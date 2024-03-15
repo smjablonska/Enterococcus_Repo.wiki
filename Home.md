@@ -32,6 +32,9 @@ UTI causer - pathogenic bacteria with transient elements
 Phage has been seen as a indicator of anatomical site placement 
 Will allow to distinguish if bacterial strain came from urine? 
 
+Search SRA and NCBI -- how is this helpful 
+
+
 ## **Context**
 
 A study from Texas performed a comparative genomic analysis study from 33 closed genome assemblies and 4 highly contiguous assemblies in order to identify gene enrichment in urinary strains of E. faecalis compared to E. faecalis strains from the GI and blood. This study found high phylogenetic diversity between urinary strains and relatedness between GI and urine isolates. Furthermore three distinct phages were found through plasmidfinder, which is what we are using for our project. These phages were distinctly conserved in GI and Urine strains, leading to the question of if these prophages are integrated into E. faecalis strains? And If so, can they distinctly identify isolation sites of the urinary or GI tract?  
@@ -46,12 +49,12 @@ In the culmination of all previous observations, the goal of this project is to 
 
 **Sub-goal:** Rule out false positives from SearchSRA with predetermined criteria. SearchSRA has a tendency to give back a multitude of information with hits such -- 
 
-**Non-goal: **This pipeline will look at _E. faecalis_ species only. If there is time to automate SearchSRA to be able to look at all bacterial strains, we will do so. No further involved statistics will be done other than overall abundance. 
+**Non-goal:** This pipeline will look at _E. faecalis_ species only. If there is time to automate SearchSRA to be able to look at all bacterial strains, we will do so. No further involved statistics will be done other than overall abundance. 
 
 
-The user would benefit from this project by 
+The user would benefit from this project by being able to run phage accession ids to cross check the whole SearchSRA database. Followed with the ability to cross-check with the NCBI database, the user will have a log of top hits seen from each phage, an isolation site for each hit and overall abundance of location presence. 
 
-We will measure success by 
+We will measure success by being able to run the program and receive statistics and a log of top hits as output. 
 
 ## **_Proposed Solution_**
 
