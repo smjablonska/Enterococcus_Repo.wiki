@@ -4,6 +4,10 @@ This project was compiled by Sandra Jablonska, Grace Chilton, and Ken Sandoval a
 
 All are part of the Bioinformatics Program at Loyola University Chicago.
 
+Phage Accession Numbers: 
+CP124962 --> Enterococcus phage 1_EfsC1_EF62phi
+MZ333458 --> Enterococcus phage SEsuP-1
+
 **References:**
 
 
