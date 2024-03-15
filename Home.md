@@ -42,6 +42,14 @@ Walk through a user experience to formalize your solution. Feel free to include 
 
 ```mermaid
 graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
+
+```mermaid
+graph TD;
     Get SRA credentials --> "Blast" phage sequence against all _E. faecalis_ genomes in SearchSRA;
     "Blast" phage sequence against all _E. faecalis_ genomes in SearchSRA--> Get all metagenome hits from SearchSRA;
     Get all metagenome hits from SearchSRA --> Check all hits for false positives with established criteria;
