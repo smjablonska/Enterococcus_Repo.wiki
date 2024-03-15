@@ -4,14 +4,12 @@ This project was compiled by Sandra Jablonska, Grace Chilton, and Ken Sandoval a
 
 All are part of the Bioinformatics Program at Loyola University Chicago.
 
-**References:**   Phage Accession Numbers
+## **References:**   
+Phage Accession Numbers
  
 CP124962 --> Enterococcus phage 1_EfsC1_EF62phi
 
 MZ333458 --> Enterococcus phage SEsuP-1
-
-**References:**
-
 
 **Texas Phage Paper:**
 
@@ -23,7 +21,7 @@ Sharon BM, Arute AP, Nguyen A, Tiwari S, Reddy Bonthu SS, Hulyalkar NV, Neugent 
 
 Hochstedler-Kramer, B.R., Ene, A., Putonti, C. et al. Comparative genomic analysis of clinical Enterococcus faecalis distinguishes strains isolated from the bladder. BMC Genomics 24, 752 (2023). https://doi.org/10.1186/s12864-023-09818-z
 
-**##Overview**
+## **Overview**
 
 Enterococcus faecalis is a common gastrointestinal tract (GI) bacteria. It is usually harmless in the GI but can cause severe infection when spread. This ability to be an opportunistic pathogen is noted as E. faecalis is a predisposing factor for urinary tract infections (UTIs). There is a knowledge gap in how E. faecalis colonizes and survives in the urinary tract. Urinary tract infections present a global health issue that is disproportionately affecting women, with more than 60% of women encountering at least one UTI in their lifetime. 
 
