@@ -20,26 +20,26 @@ A description of the problem at hand, why this project is necessary and what peo
 
 **Goals & Non-Goals:**
 
-Goal: Develop a Python pipeline utilizing both NCBI and SearchSRA databases to check for phage presence while also assessing overall abundance based on anatomical site.
+Goal: Develop a Python pipeline utilizing both NCBI and SearchSRA databases to check for phage presence. "Top hits" or results from SearchSRA will have SRA/SAA ids associated. From these ids, cross reference to NCBI to attain isolation sites and conduct overall abundance statistics to see if specified prophages are mostly found in _ E. faecalis_ strains isolated from urine.  
 
-Sub-goal: By inputing phage sequences or accession numbers, the SRA 
+Sub-goal: Rule out false positives from SearchSRA with predetermined criteria. 
 
 Rather than automating comparisons across all samples indiscriminately, the pipeline will compare one designated sample against others within the directory. ANI values will be generated for each comparison, iterating through all samples in the directory. These ANI values will then be cross-referenced to establish a basic phylogenetic relationship based on sample similarity. This approach has potential implications for elucidating evolutionary connections between samples initially perceived as similar strains, offering valuable insights for virus cataloging endeavors.
 
-Non-goal: This pipeline will look at two samples and compare. It will not automate comparisons between ALL samples in a provided directory (this would be too multidimensional and likely overkill for this project). Only two samples at a time provided by the user will be analyzed.
-
-Goals & Non-Goals (1 pt)
-
-Goals should:
+Non-goal: This pipeline will look at E. faecalis species only. If there is time to automate SearchSRA to be able to look at all bacterial strains, we will do so. No further involved statistics will be done other than overall abundance. 
 
 describe how the user will benefit from your project 
 specify how you will measure success
-Non-Goals are equally important to describe which problems you won’t be fixing so everyone is on the same page.
 
 **_Proposed Solution_**
+
+
 <img width="382" alt="Screenshot 2024-03-15 at 10 41 18 AM" src="https://github.com/smjablonska/Enterococcus_Repo/assets/103958073/93ef9c1f-1934-45e6-8730-17016bac2094">
 
+
+
 **Milestones**
+
 
 | Dates |Things to get done |Sandra| Grace| Ken |
 | ------------- | ------------- | ------------- | ------------- | ------------- | 
