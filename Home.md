@@ -26,14 +26,14 @@ Hochstedler-Kramer, B.R., Ene, A., Putonti, C. et al. Comparative genomic analys
 **##Overview**
 This project builds on previously observed 
 
-A high-level summary that your classmates, and more importantly, your client (faculty member), should understand. It should be no more than 3 paragraphs.
+Enterococcus faecalis is a common gastrointestinal tract (GI) bacteria. It is usually harmless in the GI but can cause severe infection when spread. This ability to be an opportunistic pathogen is noted as E. faecalis is a predisposing factor for urinary tract infections (UTIs). There is a knowledge gap in how E. faecalis colonizes and survives in the urinary tract. Urinary tract infections present a global health issue that is disproportionately affecting women, with more than 60% of women encountering at least one UTI in their lifetime. 
 
 UTI causer - pathogenic bacteria with transient elements 
 Phage has been seen as a indicator of anatomical site placement 
 Will allow to distinguish if bacterial strain came from urine? 
 
-Search SRA and NCBI -- how is this helpful 
 
+SearchSRA is a bioinformatic tool that utilizes the input of nucleotide or protein sequences against a repository of metagenomes available. Akin to NCBI-BLAST, input sequences are searched against the whole SRA database along with isolation sources ranging from environmental to the human body. While NCBI-BLAST and SRA cannot work in tandem, SRA/SAA IDs are consistent between the two databases, which makes producing a pipeline between them functional. SearchSRA can help identify specific genes, metabolisms, and proteins conserved across different isolation sources.  
 
 ## **Context**
 
