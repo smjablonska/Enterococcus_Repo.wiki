@@ -50,6 +50,11 @@ graph TD;
 
 ```mermaid
 graph TD;
+    "Get SRA credentials" --> ""Blast" phage sequence against all _E. faecalis_ genomes in SearchSRA";
+```
+
+```mermaid
+graph TD;
     Get SRA credentials --> "Blast" phage sequence against all _E. faecalis_ genomes in SearchSRA;
     "Blast" phage sequence against all _E. faecalis_ genomes in SearchSRA-->Get all metagenome hits from SearchSRA;
     Get all metagenome hits from SearchSRA-->Check all hits for false positives with established criteria;
