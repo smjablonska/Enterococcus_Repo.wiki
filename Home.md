@@ -4,11 +4,14 @@ This project was compiled by Sandra Jablonska, Grace Chilton, and Ken Sandoval a
 
 All are part of the Bioinformatics Program at Loyola University Chicago.
 
-Phage Accession Numbers: 
+Phage Accession Numbers:
+ 
 CP124962 --> Enterococcus phage 1_EfsC1_EF62phi
+
 MZ333458 --> Enterococcus phage SEsuP-1
 
 **References:**
+Sharon BM, Arute AP, Nguyen A, Tiwari S, Reddy Bonthu SS, Hulyalkar NV, Neugent ML, Palacios Araya D, Dillon NA, Zimmern PE, Palmer KL, De Nisco NJ. 2023. Genetic and functional enrichments associated with Enterococcus faecalis isolated from the urinary tract. mBio 14:e02515-23. https://doi.org/10.1128/mbio.02515-23
 
 
 ##Overview (2 pts)
