@@ -4,7 +4,7 @@ This project was compiled by Sandra Jablonska, Grace Chilton, and Ken Sandoval a
 
 All are part of the Bioinformatics Program at Loyola University Chicago.
 
-Phage Accession Numbers:
+**References:**   Phage Accession Numbers
  
 CP124962 --> Enterococcus phage 1_EfsC1_EF62phi
 
@@ -13,15 +13,17 @@ MZ333458 --> Enterococcus phage SEsuP-1
 **References:**
 
 
-_Texas Phage Paper: _
+**Texas Phage Paper:**
+
 Sharon BM, Arute AP, Nguyen A, Tiwari S, Reddy Bonthu SS, Hulyalkar NV, Neugent ML, Palacios Araya D, Dillon NA, Zimmern PE, Palmer KL, De Nisco NJ. 2023. Genetic and functional enrichments associated with Enterococcus faecalis isolated from the urinary tract. mBio 14:e02515-23. https://doi.org/10.1128/mbio.02515-23
 
-_Machine Learning Analysis of E.faecalis strains: _
+
+**Machine Learning Analysis of _E. faecalis_ strains:**
 
 
 Hochstedler-Kramer, B.R., Ene, A., Putonti, C. et al. Comparative genomic analysis of clinical Enterococcus faecalis distinguishes strains isolated from the bladder. BMC Genomics 24, 752 (2023). https://doi.org/10.1186/s12864-023-09818-z
 
-##Overview (2 pts)
+**##Overview**
 This project builds on previously observed 
 
 A high-level summary that your classmates, and more importantly, your client (faculty member), should understand. It should be no more than 3 paragraphs.
@@ -30,29 +32,35 @@ UTI causer - pathogenic bacteria with transient elements
 Phage has been seen as a indicator of anatomical site placement 
 Will allow to distinguish if bacterial strain came from urine? 
 
-##Context (1 pt)
+## **Context**
 
-A description of the problem at hand, why this project is necessary and what people need to know to assess this project.
+A study from Texas performed a comparative genomic analysis study from 33 closed genome assemblies and 4 highly contiguous assemblies in order to identify gene enrichment in urinary strains of E. faecalis compared to E. faecalis strains from the GI and blood. This study found high phylogenetic diversity between urinary strains and relatedness between GI and urine isolates. Furthermore three distinct phages were found through plasmidfinder, which is what we are using for our project. These phages were distinctly conserved in GI and Urine strains, leading to the question of if these prophages are integrated into E. faecalis strains? And If so, can they distinctly identify isolation sites of the urinary or GI tract?  
 
-**Goals & Non-Goals:**
+Inspired by this paper, Utilizing machine learning approaches, Dr. Putonti and the Wolfe lab conducted a comparison of 111 E. faecalis genomes isolated from bladder, urogenital, blood and fecal samples and found plasmid-associated genes that were enriched and rare in the bladder genomes compared to the rest of the samples. Using the previous data as the training set for the Machine learning model, 682 publicly available E. faecalis strains were tested to classify strains as either bladder or non-bladder strains with high accuracy. Results showed that transposable elements and phages has the potential to be used for differentiation. 
 
-Goal: Develop a Python pipeline utilizing both NCBI and SearchSRA databases to check for phage presence. "Top hits" or results from SearchSRA will have SRA/SAA ids associated. From these ids, cross reference to NCBI to attain isolation sites and conduct overall abundance statistics to see if specified prophages are mostly found in _ E. faecalis_ strains isolated from urine.  
+In the culmination of all previous observations, the goal of this project is to have a larger sampling size and provide insight into the overall abundance of where these specific E. faecalis phages are found anatomically. Having been previously observed prevalently in urine samples, will that be the case?
 
-Sub-goal: Rule out false positives from SearchSRA with predetermined criteria. SearchSRA has a tendency to give back a multitude of information with hits such -- 
+## **Goals & Non-Goals:**
 
-Non-goal: This pipeline will look at E. faecalis species only. If there is time to automate SearchSRA to be able to look at all bacterial strains, we will do so. No further involved statistics will be done other than overall abundance. 
+**Goal:** Develop a Python pipeline utilizing both NCBI and SearchSRA databases to check for phage presence. "Top hits" or results from SearchSRA will have SRA/SAA ids associated. From these ids, cross reference to NCBI to attain isolation sites and conduct overall abundance statistics to see if specified prophages are mostly found in _ E. faecalis_ strains isolated from urine.  
 
-describe how the user will benefit from your project 
-specify how you will measure success
+**Sub-goal:** Rule out false positives from SearchSRA with predetermined criteria. SearchSRA has a tendency to give back a multitude of information with hits such -- 
 
-**_Proposed Solution_**
+**Non-goal: **This pipeline will look at _E. faecalis_ species only. If there is time to automate SearchSRA to be able to look at all bacterial strains, we will do so. No further involved statistics will be done other than overall abundance. 
+
+
+The user would benefit from this project by 
+
+We will measure success by 
+
+## **_Proposed Solution_**
 
 
 <img width="382" alt="Screenshot 2024-03-15 at 10 41 18 AM" src="https://github.com/smjablonska/Enterococcus_Repo/assets/103958073/93ef9c1f-1934-45e6-8730-17016bac2094">
 
 
 
-**Milestones**
+## **Milestones**
 
 
 | Dates |Things to get done |Sandra| Grace| Ken |
