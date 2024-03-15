@@ -52,10 +52,11 @@ I suggest you build a table with weeks as rows and group members as columns. In 
 | March 3rd  | Spring break  | Spring break  | Spring break  | Spring break  |
 | March 11th  | Class Presentation and Design Doc | Work on Design doc/Presentation  | Work on  Presentation  | Work on Presentation|
 | March 18th  | Class Presentation   | Practice Presentation | Practice Presentation  | Practice Presentation  |
-| March 25th  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| April 1st  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| April 8th  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| April 15th  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| March 25th  | Github repo check #1 (27th)  | Start working on SearchSRA + get credentials | SearchSRA false positive criteria code  | Upload sample data + work on metadata code |
+| April 1st  | 5 minute group presentation  | Blend python code + work out kinks | Blend python code + work out kinks | Blend code if possible |
+| April 8th  | Githup repo check #2  | Work on automating pipeline and comment code  | Work on automating pipeline and comment code | Work on automating pipeline and comment code  |
+| April 15th  | Rough Draft Due  | Work on rough draft and finalize code  | Work on rough draft and finalize code  | Work on rough draft and finalize code  |
+| April 22nd  | Final Presentation  | Practice Presentation | Practice Presentation  | Practice Presentation  |
 
 
 
