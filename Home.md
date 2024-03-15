@@ -1,12 +1,14 @@
-Welcome to the Enterococcus_Repo wiki!
+### **Welcome to the Enterococcus_Repo wiki!**
 
 This project was compiled by Sandra Jablonska, Grace Chilton, and Ken Sandoval as part of Dr. Wheeler's COMP 383/483 Computational Biology class.
 
 All are part of the Bioinformatics Program at Loyola University Chicago.
 
-What should be in a design document?
+**References:**
+
 
 ##Overview (2 pts)
+This project builds on previously observed 
 
 A high-level summary that your classmates, and more importantly, your client (faculty member), should understand. It should be no more than 3 paragraphs.
 
@@ -22,9 +24,7 @@ A description of the problem at hand, why this project is necessary and what peo
 
 Goal: Develop a Python pipeline utilizing both NCBI and SearchSRA databases to check for phage presence. "Top hits" or results from SearchSRA will have SRA/SAA ids associated. From these ids, cross reference to NCBI to attain isolation sites and conduct overall abundance statistics to see if specified prophages are mostly found in _ E. faecalis_ strains isolated from urine.  
 
-Sub-goal: Rule out false positives from SearchSRA with predetermined criteria. 
-
-Rather than automating comparisons across all samples indiscriminately, the pipeline will compare one designated sample against others within the directory. ANI values will be generated for each comparison, iterating through all samples in the directory. These ANI values will then be cross-referenced to establish a basic phylogenetic relationship based on sample similarity. This approach has potential implications for elucidating evolutionary connections between samples initially perceived as similar strains, offering valuable insights for virus cataloging endeavors.
+Sub-goal: Rule out false positives from SearchSRA with predetermined criteria. SearchSRA has a tendency to give back a multitude of information with hits such -- 
 
 Non-goal: This pipeline will look at E. faecalis species only. If there is time to automate SearchSRA to be able to look at all bacterial strains, we will do so. No further involved statistics will be done other than overall abundance. 
 
