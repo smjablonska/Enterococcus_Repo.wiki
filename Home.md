@@ -10,6 +10,10 @@ What should be in a design document?
 
 A high-level summary that your classmates, and more importantly, your client (faculty member), should understand. It should be no more than 3 paragraphs.
 
+UTI causer - pathogenic bacteria with transient elements 
+Phage has been seen as a indicator of anatomical site placement 
+Will allow to distinguish if bacterial strain came from urine? 
+
 ##Context (1 pt)
 
 A description of the problem at hand, why this project is necessary and what people need to know to assess this project.
