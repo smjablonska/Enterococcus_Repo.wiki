@@ -51,11 +51,10 @@ graph TD;
 ```mermaid
 graph TD;
     Get SRA credentials --> "Blast" phage sequence against all _E. faecalis_ genomes in SearchSRA;
-    "Blast" phage sequence against all _E. faecalis_ genomes in SearchSRA--> Get all metagenome hits from SearchSRA;
-    Get all metagenome hits from SearchSRA --> Check all hits for false positives with established criteria;
-    Check all hits for false positives with established criteria
-    --> Cross check SRA/SAA ids with NCBI database and take down all isolation site information;
-Cross check SRA/SAA ids with NCBI database and take down all isolation site information-->Conduct overall abundance statistics - number of phage occurrences in specific anatomical sites;
+    "Blast" phage sequence against all _E. faecalis_ genomes in SearchSRA-->Get all metagenome hits from SearchSRA;
+    Get all metagenome hits from SearchSRA-->Check all hits for false positives with established criteria;
+    Check all hits for false positives with established criteria-->Cross check SRA/SAA ids with NCBI database and take down all isolation site information;
+    Cross check SRA/SAA ids with NCBI database and take down all isolation site information-->Conduct overall abundance statistics - number of phage occurrences in specific anatomical sites;
 ```
 
 
