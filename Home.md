@@ -36,13 +36,10 @@ describe how the user will benefit from your project 
 specify how you will measure success
 Non-Goals are equally important to describe which problems you won’t be fixing so everyone is on the same page.
 
-##Proposed Solution
+**_Proposed Solution_**
 <img width="382" alt="Screenshot 2024-03-15 at 10 41 18 AM" src="https://github.com/smjablonska/Enterococcus_Repo/assets/103958073/93ef9c1f-1934-45e6-8730-17016bac2094">
 
-
-
-
-**Milestones **
+**Milestones**
 
 | Dates |Things to get done |Sandra| Grace| Ken |
 | ------------- | ------------- | ------------- | ------------- | ------------- | 
