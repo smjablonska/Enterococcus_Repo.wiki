@@ -50,7 +50,27 @@ The user would benefit from this project by being able to run phage accession id
 We will measure success by being able to run the program and receive statistics and a log of top hits as output. 
 
 ## **_Proposed Solution_**
+Links to the tools used: 
+blast+
+* https://blast.ncbi.nlm.nih.gov/doc/blast-help/downloadblastdata.html#blast-executables
+ 
+SearchSRA 
+* https://www.searchsra.org/ 
 
+SearchSRA
+* ToolKit https://github.com/linsalrob/SearchSRAToolKit
+
+Our proposed solution involves constructing a pipeline designed to analyze a user-inputed prophage accession number against samples in the SearchSRA database. Through this a generated list of top hits, or results that have the presence of accession sample inputed will be produced. 
+
+Following a criteria step will be done in python with the previously generated list to search through query coverage or percent similarity to sequences inputed and filter out hits that do not meet the criteria. 
+
+Having generated a "filtered" list in which accession number and all results are kept, the pipeline will work to then move to NCBI and crosscheck all SRA ids with NCBI's before appending the isolation site to the "filtered" list. 
+
+Light statistics will follow with each prophage having a subsection where overall abundance is calculated from all the isolation sites present from respective hits. 
+
+For a user-friendly approach, there will be a CSV file written out with top 10 hits from each prophage input with overall abundance being done on all hits generated. Our solutions hopes to have be a fast alternative to the user in crosschecking presence of prophages across a while range of isolation sources. 
+
+We will test the code with a three specific Enterococcus observed prophages. The pipeline is broken down into four steps: SearchSRA search, SearchSRA false positive mitigation, finding of isolation sources for each kept accession, and overall abundance statistics. 
 
 <img width="382" alt="Screenshot 2024-03-15 at 10 41 18 AM" src="https://github.com/smjablonska/Enterococcus_Repo/assets/103958073/93ef9c1f-1934-45e6-8730-17016bac2094">
 
