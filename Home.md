@@ -11,8 +11,15 @@ CP124962 --> Enterococcus phage 1_EfsC1_EF62phi
 MZ333458 --> Enterococcus phage SEsuP-1
 
 **References:**
+
+
+_Texas Phage Paper: _
 Sharon BM, Arute AP, Nguyen A, Tiwari S, Reddy Bonthu SS, Hulyalkar NV, Neugent ML, Palacios Araya D, Dillon NA, Zimmern PE, Palmer KL, De Nisco NJ. 2023. Genetic and functional enrichments associated with Enterococcus faecalis isolated from the urinary tract. mBio 14:e02515-23. https://doi.org/10.1128/mbio.02515-23
 
+_Machine Learning Analysis of E.faecalis strains: _
+
+
+Hochstedler-Kramer, B.R., Ene, A., Putonti, C. et al. Comparative genomic analysis of clinical Enterococcus faecalis distinguishes strains isolated from the bladder. BMC Genomics 24, 752 (2023). https://doi.org/10.1186/s12864-023-09818-z
 
 ##Overview (2 pts)
 This project builds on previously observed 
