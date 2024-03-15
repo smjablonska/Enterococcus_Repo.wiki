@@ -49,7 +49,7 @@ The user would benefit from this project by being able to run phage accession id
 
 We will measure success by being able to run the program and receive statistics and a log of top hits as output. 
 
-## **_Proposed Solution_**
+## **Proposed Solution:**
 Links to the tools used: 
 blast+
 * https://blast.ncbi.nlm.nih.gov/doc/blast-help/downloadblastdata.html#blast-executables
