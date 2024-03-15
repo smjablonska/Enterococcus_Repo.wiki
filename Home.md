@@ -49,13 +49,15 @@ I suggest you build a table with weeks as rows and group members as columns. In 
 
 | Dates |Things to get done |Sandra| Grace| Ken |
 | ------------- | ------------- | ------------- | ------------- | ------------- | 
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| March 3rd  | Spring break  | Spring break  | Spring break  | Spring break  |
+| March 11th  | Class Presentation and Design Doc | Work on Design doc/Presentation  | Work on  Presentation  | Work on Presentation|
+| March 18th  | Class Presentation   | Practice Presentation | Practice Presentation  | Practice Presentation  |
+| March 25th  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| April 1st  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| April 8th  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| April 15th  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
-| Left-aligned | Center-aligned | Right-aligned |
-| :---         |     :---:      |          ---: |
-| git status   | git status     | git status    |
-| git diff     | git diff       | git diff      |
+
 
 
 
