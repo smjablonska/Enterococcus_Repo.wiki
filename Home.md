@@ -21,9 +21,9 @@ Sharon BM, Arute AP, Nguyen A, Tiwari S, Reddy Bonthu SS, Hulyalkar NV, Neugent 
 
 Hochstedler-Kramer, B.R., Ene, A., Putonti, C. et al. Comparative genomic analysis of clinical Enterococcus faecalis distinguishes strains isolated from the bladder. BMC Genomics 24, 752 (2023). https://doi.org/10.1186/s12864-023-09818-z
 
-## **Overview**
+## **Overview:**
 
-Enterococcus faecalis is a common gastrointestinal tract (GI) bacteria. It is usually harmless in the GI but can cause severe infection when spread. This ability to be an opportunistic pathogen is noted as E. faecalis is a predisposing factor for urinary tract infections (UTIs). There is a knowledge gap in how E. faecalis colonizes and survives in the urinary tract. Urinary tract infections present a global health issue that is disproportionately affecting women, with more than 60% of women encountering at least one UTI in their lifetime. 
+_Enterococcus faecalis_ is a common gastrointestinal tract (GI) bacteria. It is usually harmless in the GI but can cause severe infection when spread. This ability to be an opportunistic pathogen is noted as _E. faecalis_ is a predisposing factor for urinary tract infections (UTIs). There is a knowledge gap in how _E. faecalis_ colonizes and survives in the urinary tract. Urinary tract infections present a global health issue that is disproportionately affecting women, with more than 60% of women encountering at least one UTI in their lifetime. 
 
 UTI causer - pathogenic bacteria with transient elements 
 Phage has been seen as a indicator of anatomical site placement 
@@ -32,17 +32,17 @@ Will allow to distinguish if bacterial strain came from urine?
 
 SearchSRA is a bioinformatic tool that utilizes the input of nucleotide or protein sequences against a repository of metagenomes available. Akin to NCBI-BLAST, input sequences are searched against the whole SRA database along with isolation sources ranging from environmental to the human body. While NCBI-BLAST and SRA cannot work in tandem, SRA/SAA IDs are consistent between the two databases, which makes producing a pipeline between them functional. SearchSRA can help identify specific genes, metabolisms, and proteins conserved across different isolation sources.  
 
-## **Context**
+## **Context:**
 
-A study from Texas performed a comparative genomic analysis study from 33 closed genome assemblies and four highly contiguous assemblies to identify gene enrichment in urinary strains of E. faecalis compared to E. faecalis strains from the GI and blood. This study found high phylogenetic diversity between urinary strains and relatedness between GI and urine isolates. Furthermore, three distinct phages were found through the plasmid finder, which we used for our project. These phages were distinctly conserved in GI and Urine strains, leading to whether these prophages are integrated into E. faecalis strains? If so, can they distinctly identify urinary or GI tract isolation sites?
+A study from Texas performed a comparative genomic analysis study from 33 closed genome assemblies and four highly contiguous assemblies to identify gene enrichment in urinary strains of _E. faecalis_ compared to strains from the GI and blood. This study found high phylogenetic diversity between urinary strains and relatedness between GI and urine isolates. Furthermore, three distinct phages were found through the plasmid finder, which we used for our project. These phages were distinctly conserved in GI and Urine strains, leading to whether these prophages are integrated into _E. faecalis_ strains? If so, can they distinctly identify urinary or GI tract isolation sites?
 
-Inspired by this paper, Utilizing machine learning approaches, Dr. Putonti and the Wolfe lab compared 111 E. faecalis genomes isolated from bladder, urogenital, blood, and fecal samples. They found plasmid-associated genes enriched and rare in the bladder genomes compared to the remaining samples. Using the previous data as the training set for the Machine learning model, 682 publicly available E. faecalis strains were tested to classify strains as either bladder or non-bladder strains with high accuracy. Results showed that transposable elements and phages have the potential to be used for differentiation.
+Inspired by this paper, Utilizing machine learning approaches, Dr. Putonti and the Wolfe lab compared 111 _E. faecalis_ genomes isolated from bladder, urogenital, blood, and fecal samples. They found plasmid-associated genes enriched and rare in the bladder genomes compared to the remaining samples. Using the previous data as the training set for the Machine learning model, 682 publicly available _E. faecalis_ strains were tested to classify strains as either bladder or non-bladder strains with high accuracy. Results showed that transposable elements and phages have the potential to be used for differentiation.
 
-In the culmination of all previous observations, the goal of this project is to have a more extensive sampling size and provide insight into the overall abundance of where these specific E. faecalis phages are found anatomically. Having been previously observed prevalently in urine samples, will that be the case?  
+In the culmination of all previous observations, the goal of this project is to have a more extensive sampling size and provide insight into the overall abundance of where these specific _E. faecalis_ phages are found anatomically. Having been previously observed prevalently in urine samples, will that be the case?  
 
 ## **Goals & Non-Goals:**
 
-**Goal:** Develop a Python pipeline utilizing both NCBI and SearchSRA databases to check for phage presence. "Top hits" or results from SearchSRA will have SRA/SAA ids associated. From these ids, cross reference to NCBI to attain isolation sites and conduct overall abundance statistics to see if specified prophages are mostly found in _ E. faecalis_ strains isolated from urine.  
+**Goal:** Develop a Python pipeline utilizing both NCBI and SearchSRA databases to check for phage presence. "Top hits" or results from SearchSRA will have SRA/SAA ids associated. From these ids, cross reference to NCBI to attain isolation sites and conduct overall abundance statistics to see if specified prophages are mostly found in _E. faecalis_ strains isolated from urine.  
 
 **Sub-goal:** Rule out false positives from SearchSRA with predetermined criteria. SearchSRA has a tendency to give back a multitude of information with hits such -- 
 
@@ -59,7 +59,7 @@ We will measure success by being able to run the program and receive statistics 
 
 
 
-## **Milestones**
+## **Milestones:**
 
 
 | Dates |Things to get done |Sandra| Grace| Ken |
