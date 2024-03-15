@@ -47,6 +47,10 @@ A list of measurable checkpoints. This is essential to determine if you are on-t
 I suggest you build a table with weeks as rows and group members as columns. In each cell, note what each person will plan to accomplish that week. The level of granularity for these tasks is up to you; this may be one ‘evolving’ section of the document as specifics of the functionality becomes clearer. Divide tasks as equally as possible according to each individual’s strengths. Decide whether you’d like to pair program or work on sections individually. Everyone should test code. Those not doing the bulk of programming should do more of the writing for the Application Note and documentation. Presentation responsibilities should be divided up over the semester so everyone presents at some point.
 
 
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
 
 
 
