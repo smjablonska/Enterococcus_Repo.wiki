@@ -1,4 +1,4 @@
-### **Welcome to the Enterococcus_Repo wiki!**
+# **Welcome to the Enterococcus_Repo wiki!**
 
 This project was compiled by Sandra Jablonska, Grace Chilton, and Ken Sandoval as part of Dr. Wheeler's COMP 383/483 Computational Biology class.
 
