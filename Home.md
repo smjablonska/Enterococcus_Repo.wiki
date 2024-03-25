@@ -70,7 +70,7 @@ Light statistics will follow with each prophage having a subsection where overal
 
 For a user-friendly approach, there will be a CSV file written out with top 10 hits from each prophage input with overall abundance being done on all hits generated. Our solutions hopes to have be a fast alternative to the user in crosschecking presence of prophages across a while range of isolation sources. 
 
-We will test the code with a three specific Enterococcus observed prophages. The pipeline is broken down into four steps: SearchSRA search, SearchSRA false positive mitigation, finding of isolation sources for each kept accession, and overall abundance statistics. 
+We will test the code with a three specific Enterococcus observed prophages. The pipeline is broken down into four steps: SearchSRA search, SearchSRA false positive mitigation, finding of isolation sources for each kept accession, with overall abundance statistics and chi square analysis. 
 
 <img width="382" alt="Screenshot 2024-03-15 at 10 41 18 AM" src="https://github.com/smjablonska/Enterococcus_Repo/assets/103958073/93ef9c1f-1934-45e6-8730-17016bac2094">
 
