@@ -76,8 +76,7 @@ For a user-friendly approach, there will be a CSV file written out with top 10 h
 
 We will test the code with a three specific Enterococcus observed prophages. The pipeline is broken down into four steps: SearchSRA search, SearchSRA false positive mitigation, finding of isolation sources for each kept accession, with overall abundance statistics and chi square analysis. 
 
-<img width="382" alt="Screenshot 2024-03-15 at 10 41 18 AM" src="https://github.com/smjablonska/Enterococcus_Repo/assets/103958073/93ef9c1f-1934-45e6-8730-17016bac2094">
-
+<img width="592" alt="Screenshot 2024-03-27 at 3 17 38 PM" src="https://github.com/smjablonska/Enterococcus_Repo/assets/103958073/b237103e-2d9c-4498-a60e-148beff49944">
 
 
 ## **Milestones:**
