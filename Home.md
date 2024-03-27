@@ -68,6 +68,8 @@ Having generated a "filtered" list in which accession number and all results are
 
 Light statistics will follow with each prophage having a subsection where overall abundance is calculated from all the isolation sites present from respective hits. 
 
+To visualize the searchSRA filtered results, bar plots of the number of hits vs. the tissue type will be generated. These bar plots will be generated for each phage.
+ 
 For a user-friendly approach, there will be a CSV file written out with top 10 hits from each prophage input with overall abundance being done on all hits generated. Our solutions hopes to have be a fast alternative to the user in crosschecking presence of prophages across a while range of isolation sources. 
 
 We will test the code with a three specific Enterococcus observed prophages. The pipeline is broken down into four steps: SearchSRA search, SearchSRA false positive mitigation, finding of isolation sources for each kept accession, with overall abundance statistics and chi square analysis. 
