@@ -68,6 +68,8 @@ Having generated a "filtered" list in which accession number and all results are
 
 Light statistics will follow with each prophage having a subsection where overall abundance is calculated from all the isolation sites present from respective hits. 
 
+We will also attempt to statistically test if the phage is more likely to be found in the bladder as opposed to other locations. One test we will utilize is the T-test to run a test on a null-hypothesis on whether these phages are exclusive to the bladder with an alternative hypothesis in which the phages are not exclusive to the bladder. Another statistical test we will run is the chi-squared test. We will be utilizing Rstudio and SAS On Demand to perform the biostatistics. 
+
 To visualize the searchSRA filtered results, bar plots of the number of hits vs. the tissue type will be generated. These bar plots will be generated for each phage.
  
 For a user-friendly approach, there will be a CSV file written out with top 10 hits from each prophage input with overall abundance being done on all hits generated. Our solutions hopes to have be a fast alternative to the user in crosschecking presence of prophages across a while range of isolation sources. 
