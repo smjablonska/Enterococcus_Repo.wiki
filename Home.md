@@ -23,7 +23,6 @@ Hochstedler-Kramer, B.R., Ene, A., Putonti, C. et al. Comparative genomic analys
 
 **ARA Pipeline Paper**
 
-ARA (Automated SRA Records Analysis)
 Anand Maurya, Maciej Szymanski, Wojciech M Karlowski, ARA: a flexible pipeline for automated exploration of NCBI SRA datasets, GigaScience, Volume 12, 2023, giad067, https://doi.org/10.1093/gigascience/giad067
 
 ## **Overview:**
