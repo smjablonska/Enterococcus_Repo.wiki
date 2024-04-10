@@ -21,6 +21,10 @@ Sharon BM, Arute AP, Nguyen A, Tiwari S, Reddy Bonthu SS, Hulyalkar NV, Neugent 
 
 Hochstedler-Kramer, B.R., Ene, A., Putonti, C. et al. Comparative genomic analysis of clinical Enterococcus faecalis distinguishes strains isolated from the bladder. BMC Genomics 24, 752 (2023). https://doi.org/10.1186/s12864-023-09818-z
 
+** ARA Pipeline Paper**
+ARA (Automated SRA Records Analysis)
+Anand Maurya, Maciej Szymanski, Wojciech M Karlowski, ARA: a flexible pipeline for automated exploration of NCBI SRA datasets, GigaScience, Volume 12, 2023, giad067, https://doi.org/10.1093/gigascience/giad067
+
 ## **Overview:**
 
 _Enterococcus faecalis_ is a common gastrointestinal tract (GI) bacteria. It is usually harmless in the GI but can cause severe infection when spread. This ability to be an opportunistic pathogen is noted as _E. faecalis_ is a predisposing factor for urinary tract infections (UTIs). There is a knowledge gap in how _E. faecalis_ colonizes and survives in the urinary tract. Urinary tract infections present a global health issue that is disproportionately affecting women, with more than 60% of women encountering at least one UTI in their lifetime. 
@@ -59,8 +63,6 @@ blast+
  
 ARA (Automated SRA Records Analysis)
 https://github.com/maurya-anand/ARA
-Anand Maurya, Maciej Szymanski, Wojciech M Karlowski, ARA: a flexible pipeline for automated exploration of NCBI SRA datasets, GigaScience, Volume 12, 2023, giad067, https://doi.org/10.1093/gigascience/giad067
-
 
 Our proposed solution involves constructing a pipeline designed to analyze a user-inputed prophage accession number against samples in the ARA Pipeline. Through this, a generated list of top hits, or results that have the presence of accession sample inputed will be produced. 
 
