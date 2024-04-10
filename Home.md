@@ -30,7 +30,7 @@ Identifying causes of UTI's have been difficult, explanations range from a high 
 ARA (Automated SRA Records Analysis) tool is used in Perl and can be ran on the command line. ARA utilizes the NCBI SRA toolkit to retrieve the raw data in a FASTQ format from the SRA database. Additionally, NCBI entrez can provide access to sample-level metadata with the information on where the raw data is stored. This pipeline can also handle issues that will come up with fastq-dumps by using NCBI e-utilities to find the connection to the original SRA file found at the AWS, GCP, or NCBI's storage servers. This process is done by using wget program and the NGS reads are pulled with the fastq-dump. Utilizing this tool should help the downloading speed and the analysis procedures. ARA will generate a combined summary file that is sorted by the overall alignment percentage with the metadata for every SRA accession. Additionally, ARA will store each of the computation steps into individual folders which include; run accession number, run type, total spots, study accession number, title, and abstract. 
 
 
-The ARA Pipeline has the following features and capabilities: data retrieval using SRA-toolkit, data retrieval from cloud storage, choice of aligner, additional sequence analysis tools, screening mode using a fraction of a record, adapter trimming, data QC, tabular metadata output, alignment summary, and a continuation of interrupted analysis. 
+The ARA Pipeline has the following features and capabilities: data retrieval using SRA-toolkit, data retrieval from cloud storage, choice of aligner, additional sequence analysis tools, screening mode using a fraction of a record, adapter trimming, data QC, tabular metadata output, alignment summary, and a continuation of interrupted analysis. ARA will produce a product of about tens of millions of hits from the database so we will be narrowing down the total hits to our specific species, Enterococcus Faecalis. 
 
 ## **Context:**
 
@@ -44,13 +44,13 @@ In the culmination of all previous observations, the goal of this project is to 
 
 **Goal:** Develop a Python pipeline utilizing both NCBI and SRA databases to check for phage presence. "Top hits" or results from ARA will have SRA/SAA ids associated. From these ids, cross reference to NCBI to attain isolation sites and conduct overall abundance statistics to see if specified prophages are mostly found in _E. faecalis_ strains isolated from urine.  
 
-**Sub-goal:** Rule out false positives from SearchSRA with predetermined criteria. SearchSRA has the issue of producing hits even if only one read is observed from the intended output. Criteria will be decided to limit these false positives either through query coverage of another percent measure of the wanted prophage.
+**Sub-goal:** Download and Run the ARA pipeline. ARA has system requirements that are exhaustive for the server. ARA also requires software programs such as Conda or Mamba which may not work efficiently on the current server. Once the pipeline is installed and running, the remaining parts of this project will run smoothly. 
 
 **Non-goal:** This pipeline will look at _E. faecalis_ species only. If there is time to automate ARA pipeline to be able to look at all bacterial strains, we will do so. No further involved statistics will be done other than overall abundance. 
 
-The user would benefit from this project by being able to run phage accession ids to cross check the whole SearchSRA database. Followed with the ability to cross-check with the NCBI database, the user will have a log of top hits seen from each phage, an isolation site for each hit and overall abundance of location presence. 
+The user would benefit from this project by being able to run phage accession ids to cross check the whole ARA database. Followed with the ability to cross-check with the NCBI database, the user will have a log of top hits seen from each phage, an isolation site for each hit and overall abundance of location presence. 
 
-We will measure success by being able to run the program and receive statistics and a log of top hits as output. 
+We will measure success by being able to run the program and receive statistics and a log of top hits after the hits have been narrowed down to Enterococcus Faecalis as output. 
 
 ## **Proposed Solution:**
 Links to the tools used: 
@@ -58,6 +58,7 @@ blast+
 * https://blast.ncbi.nlm.nih.gov/doc/blast-help/downloadblastdata.html#blast-executables
  
 ARA (Automated SRA Records Analysis)
+https://github.com/maurya-anand/ARA
 Anand Maurya, Maciej Szymanski, Wojciech M Karlowski, ARA: a flexible pipeline for automated exploration of NCBI SRA datasets, GigaScience, Volume 12, 2023, giad067, https://doi.org/10.1093/gigascience/giad067
 
 
@@ -75,7 +76,7 @@ To visualize the ARA Metadata, bar plots of the number of hits vs. the tissue ty
  
 For a user-friendly approach, there will be a CSV file written out with top 10 hits from each prophage input with overall abundance being done on all hits generated. Our solutions hopes to have be a fast alternative to the user in crosschecking presence of prophages across a while range of isolation sources. 
 
-We will test the code with a three specific Enterococcus observed prophages. The pipeline is broken down into four steps: SearchSRA search, SearchSRA false positive mitigation, finding of isolation sources for each kept accession, with overall abundance statistics and chi square analysis. 
+We will test the code with a three specific Enterococcus observed prophages. The pipeline is broken down into four steps: ARA Pipeline installation, Narrowing down ARA's hits to Entercoccus Faecalis, finding of isolation sources for each kept accession, with overall abundance statistics and chi square analysis. 
 
 <img width="592" alt="Screenshot 2024-03-27 at 3 17 38 PM" src="https://github.com/smjablonska/Enterococcus_Repo/assets/103958073/b237103e-2d9c-4498-a60e-148beff49944">
 
