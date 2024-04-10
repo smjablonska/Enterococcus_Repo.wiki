@@ -62,7 +62,7 @@ blast+
 * https://blast.ncbi.nlm.nih.gov/doc/blast-help/downloadblastdata.html#blast-executables
  
 ARA (Automated SRA Records Analysis)
-https://github.com/maurya-anand/ARA
+* https://github.com/maurya-anand/ARA
 
 Our proposed solution involves constructing a pipeline designed to analyze a user-inputed prophage accession number against samples in the ARA Pipeline. Through this, a generated list of top hits, or results that have the presence of accession sample inputed will be produced. 
 
