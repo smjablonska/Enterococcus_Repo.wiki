@@ -48,7 +48,7 @@ In the culmination of all previous observations, the goal of this project is to 
 
 **Goal:** Develop a Python pipeline utilizing both NCBI and SRA databases to check for phage presence. "Top hits" or results from ARA will have SRA/SAA ids associated. From these ids, cross reference to NCBI to attain isolation sites and conduct overall abundance statistics to see if specified prophages are mostly found in _E. faecalis_ strains isolated from urine.  
 
-**Sub-goal:** Download and Run the ARA pipeline. ARA has system requirements that are exhaustive for the server. ARA also requires software programs such as Conda or Mamba which may not work efficiently on the current server. Once the pipeline is installed and running, the remaining parts of this project will run smoothly. 
+**Sub-goal:** Download and Run the ARA pipeline. ARA has system requirements that are exhaustive for the server. ARA also requires software programs such as Conda or Mamba which may not work efficiently on the current server. Once the pipeline is installed and running, the remaining parts of this project will run smoothly with referencing the Biosample Database of NCBI to obtain the isolation source information. 
 
 **Non-goal:** This pipeline will look at _E. faecalis_ species only. If there is time to automate ARA pipeline to be able to look at all bacterial strains, we will do so. No further involved statistics will be done other than overall abundance. 
 
