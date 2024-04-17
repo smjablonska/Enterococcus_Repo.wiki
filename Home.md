@@ -80,9 +80,7 @@ For a user-friendly approach, there will be a CSV file written out with top 10 h
 
 We will test the code with a three specific Enterococcus observed prophages. The pipeline is broken down into four steps: ARA Pipeline installation, Narrowing down ARA's hits to Entercoccus Faecalis, finding of isolation sources for each kept accession, with overall abundance statistics and chi square analysis. 
 
-
-<img width="554" alt="Screenshot 2024-04-15 at 9 46 59 AM" src="https://github.com/smjablonska/Enterococcus_Repo/assets/103958073/e9550cdf-8540-49c6-a8bc-841807cbf9e5">
-
+![E  faecalis Pipeline Workflow](https://github.com/smjablonska/Enterococcus_Repo/assets/83044798/71335e3e-614f-474d-a7e8-dbbe32682dd8)
 
 ## **Milestones:**
 
